@@ -1,3 +1,8 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "name": "Morning Coffee at Lake Toba · 15s",
+      "file": "morning-coffee.json"
+    }
+  ]
 }
